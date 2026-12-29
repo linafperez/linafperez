@@ -44,10 +44,6 @@ I aspire to pursue a research-oriented career, contributing to scientific advanc
 
 - Monocular Motion Capture and Biomechanical Analysis
 
-## Currently Working On
-
-Developing a software tool for biomechanical data acquisition and analysis using a single smartphone camera.
-
 ## Technical Toolbox
 
 <p align="center">
