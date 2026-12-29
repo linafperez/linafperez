@@ -6,7 +6,7 @@
 
 I'm a Bioengineering undergraduate student at Pontificia Universidad Javeriana in Bogotá, Colombia, interested in the intersection of computational sciences and biomedical research.
 
-Throughout my degree, I've focused my coursework on artificial intelligence, machine learning, computer vision, medical image processing, biomedical signal processing, bioinformatics, and computational biomechanics. Beyond my academic training, my research experience has centered on the development of bioinformatics pipelines for gut microbiome analysis and multi-omics integration in Parkinson's disease, while my current work explores the application of computer vision to biomechanics through the development of a software tool for markerless biomechanical data acquisition and analysis using a single smartphone camera.
+Throughout my degree, I've focused my coursework on artificial intelligence, machine learning, computer vision, medical image processing, biomedical signal processing, bioinformatics, and computational biomechanics. Beyond my academic training, my research experience has centered on the development of bioinformatics pipelines for gut microbiome analysis and multi-omics integration in Parkinson's disease, while my current work explores the application of computer vision to biomechanics through the development of a software tool for markerless biomechanical data acquisition and analysis from monocular video.
 
 I'm committed to pursuing a research-oriented career, exploring new computational approaches, and contributing to interdisciplinary research while continuously expanding my scientific knowledge and technical skills.
 
