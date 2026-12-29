@@ -16,16 +16,11 @@ I aspire to pursue a research-oriented career, contributing to scientific advanc
   <img src="https://img.shields.io/badge/AI_for_Healthcare-C47D96?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Machine_Learning-C47D96?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Computer_Vision-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Medical_Image_Analysis-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Biomedical_Signal_Analysis-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Bioinformatics-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computational_Biology-C47D96?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Bioinformatics_%26_Computational_Biology-C47D96?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Computational_Biomechanics-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Human_Motion_Analysis-C47D96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Wearable_Sensing_%26_Digital_Health-C47D96?style=for-the-badge"/>
 </p>
 
-## Selected Projects
+## My Projects
 
 ### Artificial Intelligence & Machine Learning
 
