@@ -8,7 +8,7 @@ I'm a Bioengineering undergraduate student at Pontificia Universidad Javeriana i
 
 Throughout my degree, I've focused my coursework on artificial intelligence, machine learning, computer vision, medical image processing, biomedical signal processing, bioinformatics, and computational biomechanics. Alongside my coursework, my research experience has focused on multi-omics integration in Parkinson's disease, while my current work explores the application of computer vision to biomechanics through the development of a software tool for markerless biomechanical data acquisition and analysis using a single smartphone camera.
 
-I aspire to pursue a research-oriented career, contributing to scientific advances through the development of computational methods and technologies that improve our understanding of biological systems and address challenges in healthcare and human performance.
+I'm committed to pursuing a research-oriented career, exploring new computational approaches, and contributing to interdisciplinary research while continuously expanding my scientific knowledge and technical skills.
 
 ## Research Interests
 
