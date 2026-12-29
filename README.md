@@ -60,3 +60,14 @@ I aspire to pursue a research-oriented career, contributing to scientific advanc
   <img src="https://img.shields.io/badge/Git-F4D4DF?style=for-the-badge&logo=git&logoColor=333333"/>
   <img src="https://img.shields.io/badge/HPC-F4D4DF?style=for-the-badge"/>
 </p>
+
+## Connect with Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/linafperez">
+    <img src="https://img.shields.io/badge/LinkedIn-C47D96?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:linaf-perezg@javeriana.edu.co">
+    <img src="https://img.shields.io/badge/Email-C47D96?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
